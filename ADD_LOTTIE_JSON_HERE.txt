@@ -1,0 +1,1 @@
+Export your selected LottieFiles animation as Lottie JSON here named startup_animation.json. Current v2 uses built-in neon animation until Lottie rendering is integrated.
